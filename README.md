@@ -8,7 +8,7 @@ Source code, datasets, and analysis for the paper
 
 ## Citation
 
-If you use this dataset, code, or prompts in your research, please cite:
+If you use any dataset, source code, or prompts in your research, please cite:
 
 ```bibtex
 @inproceedings{,
@@ -75,16 +75,3 @@ printf 'OPENAI_API_KEY=...\nANTHROPIC_API_KEY=...\nGOOGLE_API_KEY=...\n' > .env
 Open `demo_coffee.ipynb` / `demo_hotels.ipynb` and _Run All_ — each shows one item's
 explanations across OpenAI, Anthropic, Gemini, and a local model.
 See `multi_llm_demo/README.md`.
-
-## Before pushing — quick checklist
-
-```bash
-bash cleanup_for_release.sh           # caches, node_modules, nested .git, big files
-git init && git add -A && git status  # confirm NO .env / node_modules / *.sqlite / kb_results.csv staged
-```
-
-Then smoke-test:
-
-- `cd Coffee/app && CONDITION=preference_only docker compose up --build` opens on :3000
-- `Evaluation/anaylsis/analysis_pipeline.ipynb` runs top-to-bottom
-- `multi_llm_demo/demo_coffee.ipynb` runs (at least one model)
