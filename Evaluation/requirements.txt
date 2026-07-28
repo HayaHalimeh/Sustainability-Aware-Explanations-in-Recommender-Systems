@@ -1,0 +1,14 @@
+# Analysis + stimulus-validation notebooks
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+factor_analyzer
+sentence-transformers   # embeddings for the distinctiveness check
+umap-learn              # 2-D projection in stimulus validation
+openai>=1.40.0          # GPT-5 judge in llm_as_judge.ipynb
+pydantic>=2
+python-dotenv
+jupyter
