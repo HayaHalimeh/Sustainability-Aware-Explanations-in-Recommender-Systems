@@ -6,10 +6,6 @@ Source code, datasets, and analysis for the paper
 **Authors:** Haya Halimeh, Dietmar Jannach, Oliver Müller
 **Venue:** Submitted for publication
 
-## Citation
-
-If you use any dataset, source code, or prompts in your research, please cite:
-
 ## What's included
 
 (a) the study apps, (b) the item datasets and scripts for creating them, (c) the explanations generated during the experiment, (d) the stimulus validation, (e) the analysis of all reported results, and (f) a demo for generating explanations with any LLM.
