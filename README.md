@@ -3,23 +3,12 @@
 Source code, datasets, and analysis for the paper
 **"Nudging Sustainable Choices through LLM-Generated Recommendation Explanations."**
 
-**Authors:** a, b, c
-**Venue:** To appear in [ ]
+**Authors:** Haya Halimeh, Dietmar Jannach, Oliver Müller
+**Venue:** Submitted for publication
 
 ## Citation
 
 If you use any dataset, source code, or prompts in your research, please cite:
-
-```bibtex
-@inproceedings{,
-  author    = {},
-  title     = {Nudging Sustainable Choices through LLM-Generated Recommendation Explanations},
-  booktitle = {},
-  year      = {2026},
-  publisher = {},
-  address   = {}
-}
-```
 
 ## What's included
 
@@ -36,7 +25,7 @@ multi_llm_demo/         notebook demo: run the explanation prompts with any LLM
 Evaluation/             results + stimulus audit (notebooks)
   anaylsis/             behavioural results (RQ1-RQ3), demographics, checks, figures
   stimuli/              stimulus validation + LLM-as-judge audit
-datasets/               item datasets, cleaned user responses (user_data.csv)generated explanations (llm_explanations.csv), and the human validation sheets
+datasets/               item datasets, cleaned user responses (user_data.csv),  generated explanations (llm_explanations.csv), and the human validation sheets
 ```
 
 ## Prerequisites
