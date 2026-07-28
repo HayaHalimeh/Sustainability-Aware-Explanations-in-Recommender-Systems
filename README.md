@@ -4,6 +4,7 @@ Source code, datasets, and analysis for the paper
 **"Nudging Sustainable Choices through LLM-Generated Recommendation Explanations."**
 
 **Authors:** Haya Halimeh, Dietmar Jannach, Oliver Müller
+
 **Venue:** Submitted for publication
 
 ## What's included
