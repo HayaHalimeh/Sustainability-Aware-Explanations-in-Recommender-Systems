@@ -38,3 +38,5 @@ kb_cache.pkl
 # ─────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+
+cleanup_for_release.sh
