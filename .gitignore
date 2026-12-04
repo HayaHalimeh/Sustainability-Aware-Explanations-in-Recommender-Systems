@@ -40,3 +40,9 @@ kb_cache.pkl
 Thumbs.db
 
 cleanup_for_release.sh
+
+# ─────────────────────────────────────────────────────────────
+# Re-run outputs of the evaluation notebooks
+# ─────────────────────────────────────────────────────────────
+Evaluation/stimuli/outputs/
+Evaluation/stimuli/*.svg

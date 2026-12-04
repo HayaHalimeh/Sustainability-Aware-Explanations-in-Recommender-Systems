@@ -3,9 +3,10 @@ pandas
 numpy
 scipy
 statsmodels
-scikit-learn
+scikit-learn<1.8        # factor_analyzer 0.5.1 fails with scikit-learn 1.8+
 matplotlib
 factor_analyzer
+semopy                  # SEM / CFA in the exploratory mediation section
 sentence-transformers   # embeddings for the distinctiveness check
 umap-learn              # 2-D projection in stimulus validation
 openai>=1.40.0          # GPT-5 judge in llm_as_judge.ipynb
