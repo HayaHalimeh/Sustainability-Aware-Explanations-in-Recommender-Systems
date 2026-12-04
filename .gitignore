@@ -46,3 +46,6 @@ cleanup_for_release.sh
 # ─────────────────────────────────────────────────────────────
 Evaluation/stimuli/outputs/
 Evaluation/stimuli/*.svg
+
+# any env file variant (e.g. ".env copy")
+.env*
